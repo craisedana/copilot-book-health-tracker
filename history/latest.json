@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-08",
   "delta": {
     "enabled": true,
-    "prev_date": "2026-12-05",
-    "date": "2026-12-06",
-    "seats_delta": 80429,
-    "ubb_delta": 152882779,
-    "net_delta": 83095964,
-    "up": 37,
+    "prev_date": "2026-12-07",
+    "date": "2026-12-08",
+    "seats_delta": 89465,
+    "ubb_delta": 178322570,
+    "net_delta": 96923193,
+    "up": 36,
     "down": 3,
-    "note": "Assigned seats +80429, gross UBB +$152,882,779 across 40 moving accounts."
+    "note": "Assigned seats +89465, gross UBB +$178,322,570 across 39 moving accounts."
   }
 }
