@@ -1,10 +1,10 @@
-# Copilot Book Health — 2026-12-31
+# Copilot Book Health — 2027-01-01
 
-Day-over-day change since 2026-12-30:
+Day-over-day change since 2026-12-31:
 
-- Assigned Copilot seats: +342266
-- Gross UBB: +$1,047,016,077
-- Net / billable UBB: +$569,081,944
-- Accounts moving: 37 up / 1 down
+- Assigned Copilot seats: +359380
+- Gross UBB: +$1,130,777,353
+- Net / billable UBB: +$614,608,492
+- Accounts moving: 39 up / 1 down
 
 Published: https://craisedana.github.io/copilot-book-health-tracker/
